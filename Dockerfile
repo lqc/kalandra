@@ -28,7 +28,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
  && rm -r /tmp/kalandra-wheel
 
 # --- Final stage ---
-FROM python:3.14-slim-trixie
+FROM python:3.15-slim-trixie
 
 LABEL org.opencontainers.image.source=https://github.com/lqc/kalandra
 LABEL org.opencontainers.image.description="Kalandra is a tool to mirror Git repositories."
